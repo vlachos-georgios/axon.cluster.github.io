@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#000f1d"/>
+      <stop offset="1" stop-color="#00172e"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#007c89"/>
+      <stop offset="1" stop-color="#002f86"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="4" y="0" fill="url(#acc)"/>
+  <rect width="1200" height="4" y="626" fill="url(#acc)"/>
+  <circle cx="1100" cy="80" r="260" fill="#002f86" opacity="0.35"/>
+  <circle cx="140" cy="560" r="300" fill="#007c89" opacity="0.28"/>
+  <rect x="90" y="70" width="92" height="92" rx="24" fill="url(#acc)"/>
+  <text x="136" y="138" font-family="Arial, sans-serif" font-weight="bold" font-size="56" text-anchor="middle" fill="#e7ecf6">A</text>
+  <text x="210" y="118" font-family="Arial, sans-serif" font-weight="bold" font-size="52" fill="#e7ecf6">AXON Cluster</text>
+  <text x="210" y="152" font-family="Arial, sans-serif" font-size="24" letter-spacing="6" fill="#9fb3c3">DEEP-TECH MANAGEMENT &amp; GOVERNANCE</text>
+  <text x="90" y="340" font-family="Arial, sans-serif" font-weight="bold" font-size="54" fill="#e7ecf6">Λύνουμε super-wicked προβλήματα</text>
+  <text x="90" y="410" font-family="Arial, sans-serif" font-weight="bold" font-size="54" fill="url(#acc)">με βαθιές τεχνολογίες &amp; ανθρώπινη επαύξηση</text>
+  <text x="90" y="500" font-family="Arial, sans-serif" font-size="30" fill="#9fb3c3">Πανεπιστήμιο Δυτικής Μακεδονίας · BSc &amp; MSc · Spin-offs &amp; Startups</text>
+</svg>
